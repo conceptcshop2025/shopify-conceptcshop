@@ -104,6 +104,19 @@
             "link_text": "magasiner"
           }
         },
+        "item_banner_z4c4Yq": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px.png",
+            "background_color": "#69715B",
+            "title": "<strong>JOURS C!</strong>",
+            "description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore.</p>",
+            "text_color": "#F6F6F6",
+            "link_url": "shopify://collections/les-jours-c",
+            "link_text": "magasiner"
+          }
+        },
         "item_banner_zeQg3f": {
           "type": "item_banner",
           "disabled": true,
@@ -170,6 +183,7 @@
       },
       "block_order": [
         "item_banner_Kijkb4",
+        "item_banner_z4c4Yq",
         "item_banner_zeQg3f",
         "item_banner_mWGprk",
         "item_banner_RMgyNB",
