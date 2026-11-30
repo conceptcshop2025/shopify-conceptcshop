@@ -309,6 +309,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_JRHwci": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_b353a797-2855-4364-97b9-767a79aeee6b.png",
+            "promotion_title": "Un Coffret = Un cadeau!",
+            "promotion_description": "<p><strong>Jusqu’à 40 % de rabais</strong> sur une sélection de coffrets des Fêtes de vos marques préférées et un cadeau gratuit à l’achat d’un coffret! L’occasion parfaite de refaire vos réserves!</p>",
+            "promotion_link": "shopify://collections/coffrets",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -333,7 +347,8 @@
         "promotion_card_W7BpWz",
         "promotion_card_zY6MaA",
         "promotion_card_YYtRYb",
-        "promotion_card_FKybnQ"
+        "promotion_card_FKybnQ",
+        "promotion_card_JRHwci"
       ],
       "name": "# Promotions list",
       "settings": {
