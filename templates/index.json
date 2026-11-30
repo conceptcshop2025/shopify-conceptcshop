@@ -92,8 +92,21 @@
     "c_home_multi_banner_EHJpLw": {
       "type": "c-home-multi-banner",
       "blocks": {
+        "item_banner_Kijkb4": {
+          "type": "item_banner",
+          "settings": {
+            "image": "shopify://shop_images/Ilettre_Cyber_Monday_2026_1.png",
+            "background_color": "#252728",
+            "title": "<strong>CYBER MONDAY</strong>",
+            "description": "<p>5 produits à moitié prix, pour un temps limité! <strong>Jusqu’au 2 décembre, profitez de 50 % de rabais</strong> sur notre sélection beauté. À ce prix-là, mieux vaut ne pas attendre!</p>",
+            "text_color": "#f6f6f6",
+            "link_url": "shopify://collections/l-offre-du-moment",
+            "link_text": "magasiner"
+          }
+        },
         "item_banner_zeQg3f": {
           "type": "item_banner",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Slider_Mobile_Jours_Noirs_2026_2_34e18585-4637-4b0c-86ba-a0b0c30cfb5a.png",
             "background_color": "#252728",
@@ -128,19 +141,6 @@
             "link_text": "magasiner"
           }
         },
-        "item_banner_Kijkb4": {
-          "type": "item_banner",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Ilettre_Cyber_Monday_2026_1.png",
-            "background_color": "#252728",
-            "title": "<strong>CYBER MONDAY</strong>",
-            "description": "<p>5 produits à moitié prix, pour un temps limité! <strong>Jusqu’au 2 décembre, profitez de 50 % de rabais</strong> sur notre sélection beauté. À ce prix-là, mieux vaut ne pas attendre!</p>",
-            "text_color": "#F6F6F6",
-            "link_url": "shopify://collections/l-offre-du-moment",
-            "link_text": ""
-          }
-        },
         "item_banner_ErkAzK": {
           "type": "item_banner",
           "disabled": true,
@@ -169,10 +169,10 @@
         }
       },
       "block_order": [
+        "item_banner_Kijkb4",
         "item_banner_zeQg3f",
         "item_banner_mWGprk",
         "item_banner_RMgyNB",
-        "item_banner_Kijkb4",
         "item_banner_ErkAzK",
         "item_banner_6fkeqz"
       ],
