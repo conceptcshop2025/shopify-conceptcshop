@@ -323,6 +323,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_ekqhVi": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_7.png",
+            "promotion_title": "15% de rabais",
+            "promotion_description": "<p>Profitez de 15 % de rabais sur nos fiertés québécoises : Groom, Lolo, Laboratoires Druide, Cocooning Love, BKIND, Soja & Co et NUDA. De belles découvertes d’ici à intégrer à votre routine ou à offrir!</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-12",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -348,7 +362,8 @@
         "promotion_card_zY6MaA",
         "promotion_card_YYtRYb",
         "promotion_card_FKybnQ",
-        "promotion_card_JRHwci"
+        "promotion_card_JRHwci",
+        "promotion_card_ekqhVi"
       ],
       "name": "# Promotions list",
       "settings": {
