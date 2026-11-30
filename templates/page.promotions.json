@@ -460,6 +460,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_YPWCbT": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_def29b91-8b78-4edf-8fd5-3afa98d99e46.png",
+            "promotion_title": "Cadeau Matrix",
+            "promotion_description": "<p>À l’achat de 2 produits Matrix, recevez gratuitement le masque hydratation intense Food For Soft 75 ml!</p>",
+            "promotion_link": "shopify://collections/matrix",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -468,7 +482,8 @@
         "promotion_card_tpGh3E",
         "promotion_card_dnMnRF",
         "promotion_card_37YJww",
-        "promotion_card_8dRH8e"
+        "promotion_card_8dRH8e",
+        "promotion_card_YPWCbT"
       ],
       "name": "# Promotions list",
       "settings": {
