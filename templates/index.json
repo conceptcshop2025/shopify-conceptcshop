@@ -422,6 +422,19 @@
     "custom_promotions_list_iYkpnQ": {
       "type": "custom-promotions-list",
       "blocks": {
+        "promotion_card_pxnJGT": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_title": "",
+            "promotion_description": "",
+            "promotion_link": "",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_g8FNng": {
           "type": "promotion_card",
           "settings": {
@@ -500,30 +513,16 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_BV4iK9": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_e7132d1a-c41a-45cb-b54e-659812f30c5a.png",
-            "promotion_title": "Nouveauté Redken",
-            "promotion_description": "<p>Découvrez Acidic Cleansing Mist, le nouveau shampoing sec en brume qui absorbe jusqu’à 4 jours d’excès de sébum en une utilisation, sans laisser de résidus blancs!</p>",
-            "promotion_link": "shopify://products/redken-shampoing-sec-acidic-cleansing-mist-100-ml",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
+        "promotion_card_pxnJGT",
         "promotion_card_g8FNng",
         "promotion_card_QW79ab",
         "promotion_card_9DbyhL",
         "promotion_card_zV4Y6J",
         "promotion_card_rwPfUP",
-        "promotion_card_FGiEbd",
-        "promotion_card_BV4iK9"
+        "promotion_card_FGiEbd"
       ],
       "name": "# Promotions list",
       "settings": {
