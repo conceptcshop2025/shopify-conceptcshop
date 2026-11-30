@@ -295,6 +295,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_FKybnQ": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_f3dff080-36c6-464d-be6f-75a9701105f6.png",
+            "promotion_title": "30 % de rabais",
+            "promotion_description": "<p>Retrouvez les accessoires Concept C pour faciliter votre routine et compléter vos coiffures. Des essentiels à s’offrir ou à glisser dans les bas de Noël!</p>",
+            "promotion_link": "shopify://collections/concept-c",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -318,7 +332,8 @@
         "promotion_card_U3wzeX",
         "promotion_card_W7BpWz",
         "promotion_card_zY6MaA",
-        "promotion_card_YYtRYb"
+        "promotion_card_YYtRYb",
+        "promotion_card_FKybnQ"
       ],
       "name": "# Promotions list",
       "settings": {
