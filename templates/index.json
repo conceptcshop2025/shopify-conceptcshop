@@ -167,15 +167,15 @@
             "link_text": "magasiner"
           }
         },
-        "item_banner_6fkeqz": {
+        "item_banner_LyENpw": {
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Coffrets_750_x_600_px_2.png",
-            "background_color": "#d6b3ab",
-            "title": "<strong>JUSQU'À 40% DE RABAIS</strong>",
-            "description": "<p>Découvrez notre sélection de coffrets des Fêtes de vos marques préférées. Des essentiels beauté à offrir ou à s’offrir, pour faire plaisir à tous les coups!</p>",
-            "text_color": "#000000",
+            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_f7bf09f3-9f83-4c4a-b884-6cd8af61aef6.png",
+            "background_color": "#69715B",
+            "title": "&nbsp;<strong>UN COFFRET = UN CADEAU!</strong>",
+            "description": "<p><strong>Jusqu’à 40 % de rabais</strong> sur une sélection de coffrets des Fêtes de vos marques préférées et un cadeau gratuit à l’achat d’un coffret! L’occasion parfaite de refaire vos réserves!</p>",
+            "text_color": "#F6F6F6",
             "link_url": "shopify://collections/coffrets",
             "link_text": "magasiner"
           }
@@ -188,7 +188,7 @@
         "item_banner_mWGprk",
         "item_banner_RMgyNB",
         "item_banner_ErkAzK",
-        "item_banner_6fkeqz"
+        "item_banner_LyENpw"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
       "settings": {
