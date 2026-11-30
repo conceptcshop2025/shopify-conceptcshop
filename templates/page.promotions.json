@@ -337,6 +337,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_fdznYm": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_912c7ea0-de82-4520-ab5b-876af2514dc0.png",
+            "promotion_title": "40% de rabais",
+            "promotion_description": "",
+            "promotion_link": "shopify://products/rene-furterer-coffret-triphasic-reactional-cure-complete-mars-2025",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -363,7 +377,8 @@
         "promotion_card_YYtRYb",
         "promotion_card_FKybnQ",
         "promotion_card_JRHwci",
-        "promotion_card_ekqhVi"
+        "promotion_card_ekqhVi",
+        "promotion_card_fdznYm"
       ],
       "name": "# Promotions list",
       "settings": {
