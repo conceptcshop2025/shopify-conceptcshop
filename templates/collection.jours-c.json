@@ -16,8 +16,8 @@
       ],
       "settings": {
         "color_scheme": "scheme-c7b29e64-3e26-4e34-b168-8d5e55da1244",
-        "image": "shopify://shop_images/Desk_Haut_Collection_Jours_C.png",
-        "mobile_image": "shopify://shop_images/Haut_de_Collection_Mobile_Jours_C_750_x_300_px_c7b3907c-3931-48c7-a5dd-5f3d0db5748b.png",
+        "image": "shopify://shop_images/Desk_Haut_Collection_Jours_C_c305a37b-8dc0-4db0-84c4-27245a0a5774.png",
+        "mobile_image": "shopify://shop_images/Haut_de_Collection_Mobile_Jours_C_750_x_300_px_5ae7b34e-43e3-4782-8bfa-792454babdf3.png",
         "image_size": "auto",
         "allow_transparent_header": false,
         "show_image": true,
@@ -27,6 +27,7 @@
         "show_collection_description": false,
         "show_breadcrumb": true,
         "content_width": "xs",
+        "text_alignment": "center",
         "overlay_color": "#000000",
         "overlay_opacity": 0
       }
@@ -61,6 +62,7 @@
         "show_categories": false,
         "subheading": "",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
