@@ -21,6 +21,19 @@
     "custom_promotions_list_zWBgwM": {
       "type": "custom-promotions-list",
       "blocks": {
+        "promotion_card_rc8g7e": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_b4c47088-a9ae-4ad3-a4f0-5a22813334f2.png",
+            "promotion_title": "Cyber Monday",
+            "promotion_description": "<p>5 produits à moitié prix, pour un temps limité! <strong>Jusqu’au 2 décembre, profitez de 50 % de rabais</strong> sur notre sélection beauté. À ce prix-là, mieux vaut ne pas attendre!</p>",
+            "promotion_link": "shopify://collections/l-offre-du-moment",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_WpkijQ": {
           "type": "promotion_card",
           "settings": {
@@ -204,6 +217,32 @@
             "expiration_day": "01"
           }
         },
+        "promotion_card_FWmhf9": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_690c49c1-27d3-4a52-aad6-da07093ee5f5.png",
+            "promotion_title": "30% de rabais",
+            "promotion_description": "<p>Acidic Grow Full de Redken pour des cheveux plus épais, plus denses et plus forts! En prime, recevez un échantillon gratuit à l’achat d’un produit.</p>",
+            "promotion_link": "shopify://collections/offre-a-decouvrir",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
+        "promotion_card_zY6MaA": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026.png",
+            "promotion_title": "Les Jours C!",
+            "promotion_description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore.</p>",
+            "promotion_link": "shopify://collections/les-jours-c",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_W7BpWz": {
           "type": "promotion_card",
           "settings": {
@@ -216,50 +255,10 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_rc8g7e": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_b4c47088-a9ae-4ad3-a4f0-5a22813334f2.png",
-            "promotion_title": "Cyber Monday",
-            "promotion_description": "<p>5 produits à moitié prix, pour un temps limité! <strong>Jusqu’au 2 décembre, profitez de 50 % de rabais</strong> sur notre sélection beauté. À ce prix-là, mieux vaut ne pas attendre!</p>",
-            "promotion_link": "shopify://collections/l-offre-du-moment",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_zY6MaA": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026.png",
-            "promotion_title": "Les Jours C!",
-            "promotion_description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore.</p>",
-            "promotion_link": "shopify://collections/les-jours-c",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_FWmhf9": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_690c49c1-27d3-4a52-aad6-da07093ee5f5.png",
-            "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Acidic Grow Full de Redken pour des cheveux plus épais, plus denses et plus forts! En prime, recevez un échantillon gratuit à l’achat d’un produit.</p>",
-            "promotion_link": "shopify://collections/offre-a-decouvrir",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
+        "promotion_card_rc8g7e",
         "promotion_card_WpkijQ",
         "promotion_card_WcjYTd",
         "promotion_card_ztqWp8",
@@ -274,10 +273,9 @@
         "promotion_card_rwFQhP",
         "promotion_card_ekqhVi",
         "promotion_card_U3wzeX",
-        "promotion_card_W7BpWz",
-        "promotion_card_rc8g7e",
+        "promotion_card_FWmhf9",
         "promotion_card_zY6MaA",
-        "promotion_card_FWmhf9"
+        "promotion_card_W7BpWz"
       ],
       "name": "# Promotions list",
       "settings": {
