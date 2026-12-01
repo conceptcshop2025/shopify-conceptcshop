@@ -99,34 +99,9 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_rgnfab": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_7721aa52-3f23-40e8-828b-6f215e0f90db.png",
-            "promotion_title": "Extra 15% de rabais",
-            "promotion_description": "<p>Découvrez nos sprays sans rinçage pour démêler, hydrater et adoucir vos cheveux en toute simplicité.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-9",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_jYHafK": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/10_0439332b-c547-45ea-91ca-48a3624dc285.png",
-            "promotion_title": "15% de rabais",
-            "promotion_description": "<p>Profitez de 15 % de rabais sur vos shampoings et revitalisants Pureology préférés en format d’un litre! L’occasion parfaite de faire le plein de vos essentiels capillaires tout en économisant.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-14",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_NB9hyT": {
           "type": "promotion_card",
+          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/7_35f440cf-8592-4d7c-a398-15da7bdedda6.png",
             "promotion_title": "25% de rabais",
@@ -138,23 +113,10 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_jgy3wm": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/8_0f43cd66-e64b-4a6e-bc7b-60c3423a4d56.png",
-            "promotion_title": "Jusqu'à 25% de rabais",
-            "promotion_description": "<p>Découvrez la nouvelle routine anti-frisottis de L’Oréal Professionnel pour des cheveux plus lisses et brillants, avec jusqu’à 2 semaines de contrôle des frisottis.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-11",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_k8ftTc": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/5_da5b4fcf-d40f-4059-bab6-62fb0889d845.png",
+            "promotion_image": "shopify://shop_images/4_47634f2b-b230-4648-bc88-dc494a338bdd.png",
             "promotion_title": "Bas de Noël",
             "promotion_description": "<p>Un petit cadeau en plus pour les Fêtes! Recevez une pochette GRATUITE à l’achat de 45 $ de nos essentiels beauté parfaits pour remplir les bas de Noël!</p>",
             "promotion_link": "shopify://collections/bas-de-noel-1",
@@ -167,7 +129,7 @@
         "promotion_card_rwFQhP": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/6_c66452f5-e52c-428b-8ed9-c04497520172.png",
+            "promotion_image": "shopify://shop_images/5_0c4632e6-ad22-4230-b2a8-8ab8c947ecc9.png",
             "promotion_title": "Coffrets des Fêtes",
             "promotion_description": "<p>Profitez de jusqu’à 40 % de rabais sur notre sélection de coffrets des Fêtes de vos marques préférées, parfaits pour offrir ou vous faire plaisir!</p>",
             "promotion_link": "shopify://collections/coffrets",
@@ -180,7 +142,7 @@
         "promotion_card_U3wzeX": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/3_0bf60728-daf7-486d-86bd-cfd6c76bf61b.png",
+            "promotion_image": "shopify://shop_images/1_472f5b34-e936-4547-bd58-f9db5e6a6c14.png",
             "promotion_title": "Promo Outils",
             "promotion_description": "<p>Jusqu’à 40 % de rabais sur plus de 200 outils coiffants des marques GHD, T3, Avanti, Aria, Babyliss, Hot Tools, CHI et Amika!</p>",
             "promotion_link": "shopify://collections/coffre-a-outils-1",
@@ -193,7 +155,7 @@
         "promotion_card_W7BpWz": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/23_8801ae4a-cdc1-4469-bb03-d37b1a3282c1.png",
+            "promotion_image": "shopify://shop_images/26_434aa915-88c8-4075-aedb-c7c3a6827fcb.png",
             "promotion_title": "Tout à 50% de rabais",
             "promotion_description": "<p>Une liquidation de produits à 50% de rabais, en tout temps. Faites des économies sur vos essentiels beauté préférés, sans compromis sur la qualité.</p>",
             "promotion_link": "shopify://collections/la-voute",
@@ -309,10 +271,7 @@
         "promotion_card_jE3bMN",
         "promotion_card_FtGqzR",
         "promotion_card_rc8g7e",
-        "promotion_card_rgnfab",
-        "promotion_card_jYHafK",
         "promotion_card_NB9hyT",
-        "promotion_card_jgy3wm",
         "promotion_card_k8ftTc",
         "promotion_card_rwFQhP",
         "promotion_card_U3wzeX",
