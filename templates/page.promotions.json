@@ -86,6 +86,19 @@
             "expiration_day": "01"
           }
         },
+        "promotion_card_YYtRYb": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_68f8386d-3980-4cc4-9737-91984fec38f6.png",
+            "promotion_title": "25% de rabais",
+            "promotion_description": "<p>Retrouvez vos essentiels K18 pour prendre soin des cheveux abîmés, réduire la casse et retrouver douceur et force.</p>",
+            "promotion_link": "shopify://collections/k18",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_rc8g7e": {
           "type": "promotion_card",
           "settings": {
@@ -192,19 +205,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_YYtRYb": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_68f8386d-3980-4cc4-9737-91984fec38f6.png",
-            "promotion_title": "25% de rabais",
-            "promotion_description": "<p>Retrouvez vos essentiels K18 pour prendre soin des cheveux abîmés, réduire la casse et retrouver douceur et force.</p>",
-            "promotion_link": "shopify://collections/k18",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_FKybnQ": {
           "type": "promotion_card",
           "disabled": true,
@@ -268,6 +268,7 @@
         "promotion_card_ztqWp8",
         "promotion_card_jE3bMN",
         "promotion_card_FtGqzR",
+        "promotion_card_YYtRYb",
         "promotion_card_rc8g7e",
         "promotion_card_NB9hyT",
         "promotion_card_k8ftTc",
@@ -276,7 +277,6 @@
         "promotion_card_U3wzeX",
         "promotion_card_W7BpWz",
         "promotion_card_zY6MaA",
-        "promotion_card_YYtRYb",
         "promotion_card_FKybnQ",
         "promotion_card_JRHwci",
         "promotion_card_fdznYm",
