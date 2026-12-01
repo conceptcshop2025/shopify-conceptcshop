@@ -194,7 +194,6 @@
         },
         "promotion_card_YYtRYb": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_68f8386d-3980-4cc4-9737-91984fec38f6.png",
             "promotion_title": "25% de rabais",
