@@ -121,7 +121,7 @@
           "type": "item_banner",
           "settings": {
             "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_2.png",
-            "background_color": "#252728",
+            "background_color": "#69715B",
             "title": "<strong>BAS DE NOËL</strong>",
             "description": "<p>Un petit cadeau en plus pour les Fêtes! Recevez une pochette GRATUITE à l’achat de 45 $ de nos essentiels beauté parfaits pour remplir les bas de Noël!</p>",
             "text_color": "#f6f6f6",
@@ -132,8 +132,8 @@
         "item_banner_RMgyNB": {
           "type": "item_banner",
           "settings": {
-            "image": "shopify://shop_images/Slider_Mobile_Jours_Noirs_2026_1.png",
-            "background_color": "#252728",
+            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_102cf9b3-139b-4b70-b9fe-756a7277744d.png",
+            "background_color": "#69715B",
             "title": "<strong>COFFRETS DES FÊTES</strong>",
             "description": "<p>Profitez de jusqu’à 40 % de rabais sur notre sélection de coffrets des Fêtes de vos marques préférées, parfaits pour offrir ou vous faire plaisir!</p>",
             "text_color": "#f6f6f6",
