@@ -94,6 +94,7 @@
       "blocks": {
         "item_banner_Kijkb4": {
           "type": "item_banner",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Ilettre_Cyber_Monday_2026_1.png",
             "background_color": "#252728",
@@ -106,12 +107,11 @@
         },
         "item_banner_z4c4Yq": {
           "type": "item_banner",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px.png",
             "background_color": "#69715b",
             "title": "<strong>LES JOURS C!</strong>",
-            "description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore.</p>",
+            "description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore!</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/les-jours-c",
             "link_text": "magasiner"
