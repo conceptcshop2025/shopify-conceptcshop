@@ -302,10 +302,23 @@
     "custom_promotions_list_zDYMHA": {
       "type": "custom-promotions-list",
       "blocks": {
+        "promotion_card_YPWCbT": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_def29b91-8b78-4edf-8fd5-3afa98d99e46.png",
+            "promotion_title": "Cadeau Matrix",
+            "promotion_description": "<p>À l’achat de 2 produits Matrix, recevez gratuitement le masque hydratation intense Food For Soft 75 ml!</p>",
+            "promotion_link": "shopify://collections/matrix",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_4dMqKt": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_1.png",
+            "promotion_image": "shopify://shop_images/20_700b25ee-8f71-407c-aa23-6495fd4044bb.png",
             "promotion_title": "Cadeau Pureology",
             "promotion_description": "<p>À l’achat de 100 $ de produits Pureology, obtenez gratuitement le masque traitement Strength Cure 30 ml!</p>",
             "promotion_link": "shopify://collections/pureology",
@@ -318,7 +331,7 @@
         "promotion_card_T7n7NW": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_2.png",
+            "promotion_image": "shopify://shop_images/19_60317c11-999c-49b0-b629-a8ba0ca200f6.png",
             "promotion_title": "Cadeau Sun Bum",
             "promotion_description": "<p>À l’achat de 50 $ de produits Sun Bum, obtenez gratuitement le baume pour les lèvres hydratant CocoBalm &nbsp;Cerise tropicale, 4,25 g.</p>",
             "promotion_link": "shopify://collections/sun-bum",
@@ -331,7 +344,7 @@
         "promotion_card_tpGh3E": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_3.png",
+            "promotion_image": "shopify://shop_images/18_7318559a-7ae1-4339-8995-d5ef6fa66e2f.png",
             "promotion_title": "Cadeau René Furterer",
             "promotion_description": "<p>À l’achat de 2 produits René Furterer, obtenez gratuitement le pilulier magnétique Concept C x René Furterer!</p>",
             "promotion_link": "shopify://collections/rene-furterer-produits-soins-essentiel-du-cheveu",
@@ -344,7 +357,7 @@
         "promotion_card_dnMnRF": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Jours_Noirs_2026_5.png",
+            "promotion_image": "shopify://shop_images/21_40933ba0-3e9b-4bc3-bd8a-27dad9071dad.png",
             "promotion_title": "Cadeau Oribe",
             "promotion_description": "<p>À l’achat de 75 $ de produits Oribe, obtenez gratuitement le shampoing sec Gold Lust 34 g!</p>",
             "promotion_link": "shopify://collections/oribe",
@@ -354,23 +367,10 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_37YJww": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/17_1365ed85-53af-4811-ba06-21a445ca8b15.png",
-            "promotion_title": "Cadeau Shu Uemura",
-            "promotion_description": "<p>À l’achat de 2 produits Shu Uemura en format régulier, recevez gratuitement un sac des Fêtes!</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-6",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_8dRH8e": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/18_d639efb1-bc00-4719-b2ba-7f1947eddfd3.png",
+            "promotion_image": "shopify://shop_images/22_1e9ca9ee-9b60-40d1-8126-3df49f6a6922.png",
             "promotion_title": "Cadeau Iles Formula",
             "promotion_description": "<p>À l’achat de 75 $ de la gamme Iles Formula, obtenez gratuitement une serviette en microfibre blanche!</p>",
             "promotion_link": "shopify://collections/iles-formula",
@@ -379,30 +379,15 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_YPWCbT": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_def29b91-8b78-4edf-8fd5-3afa98d99e46.png",
-            "promotion_title": "Cadeau Matrix",
-            "promotion_description": "<p>À l’achat de 2 produits Matrix, recevez gratuitement le masque hydratation intense Food For Soft 75 ml!</p>",
-            "promotion_link": "shopify://collections/matrix",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
+        "promotion_card_YPWCbT",
         "promotion_card_4dMqKt",
         "promotion_card_T7n7NW",
         "promotion_card_tpGh3E",
         "promotion_card_dnMnRF",
-        "promotion_card_37YJww",
-        "promotion_card_8dRH8e",
-        "promotion_card_YPWCbT"
+        "promotion_card_8dRH8e"
       ],
       "name": "# Promotions list",
       "settings": {
