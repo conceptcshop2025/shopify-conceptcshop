@@ -121,7 +121,7 @@
           "type": "item_banner",
           "settings": {
             "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_2.png",
-            "background_color": "#69715B",
+            "background_color": "#69715b",
             "title": "<strong>BAS DE NOËL</strong>",
             "description": "<p>Un petit cadeau en plus pour les Fêtes! Recevez une pochette GRATUITE à l’achat de 45 $ de nos essentiels beauté parfaits pour remplir les bas de Noël!</p>",
             "text_color": "#f6f6f6",
@@ -133,7 +133,7 @@
           "type": "item_banner",
           "settings": {
             "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_102cf9b3-139b-4b70-b9fe-756a7277744d.png",
-            "background_color": "#69715B",
+            "background_color": "#69715b",
             "title": "<strong>COFFRETS DES FÊTES</strong>",
             "description": "<p>Économisez jusqu’à 40 % sur une sélection de coffrets des Fêtes et recevez gratuitement l’ensemble serre-tête nuage et poignets rouge Concept C à l’achat d’un coffret!</p>",
             "text_color": "#f6f6f6",
@@ -410,7 +410,6 @@
       "blocks": {
         "promotion_card_xAfEah": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_f3dff080-36c6-464d-be6f-75a9701105f6.png",
             "promotion_title": "30% de rabais",
@@ -519,8 +518,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "shampoing",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -530,8 +529,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "shampoing-sec",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -541,8 +540,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "revitalisant-1",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -552,8 +551,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "revitalisant-sans-rincage",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -563,8 +562,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "traitement",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -574,8 +573,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "produits-de-coiffage",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -585,8 +584,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "produits-de-coloration",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -596,8 +595,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "outils-accessoires",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
@@ -607,8 +606,8 @@
           "type": "collection_item",
           "settings": {
             "collection": "outils-de-coiffure",
-            "background_item_color": "#C6C7B9",
-            "border_item_color": "#69715B",
+            "background_item_color": "#c6c7b9",
+            "border_item_color": "#69715b",
             "text_item_color": "#252728",
             "overlay_color": "#000000",
             "overlay_opacity": 0
