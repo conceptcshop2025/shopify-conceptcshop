@@ -421,25 +421,12 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_QW79ab": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/16_9230b64e-573d-4d9e-8a72-fcc7a889b61a.png",
-            "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Découvrez les soins capillaires Moroccanoil, enrichis en huile d’argan, pour hydrater, nourrir et redonner douceur et brillance à vos cheveux.&nbsp;</p>",
-            "promotion_link": "shopify://collections/moroccanoil",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_9DbyhL": {
           "type": "promotion_card",
           "settings": {
             "promotion_image": "shopify://shop_images/17_676ad585-1048-446e-94d8-d36c7e03af4d.png",
             "promotion_title": "15% de rabais!",
-            "promotion_description": "<p>Pour les Jours Noirs, retrouvez vos soins capillaires Kérastase préférés à 15 % de rabais et recevez un cadeau dès 175 $ d’achat!</p>",
+            "promotion_description": "<p>Retrouvez les meilleurs vendeurs Kérastase à prix réduit! Vos soins favoris pour compléter votre routine ou refaire vos réserves.</p>",
             "promotion_link": "shopify://collections/kerastase",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
@@ -490,7 +477,6 @@
       },
       "block_order": [
         "promotion_card_xAfEah",
-        "promotion_card_QW79ab",
         "promotion_card_9DbyhL",
         "promotion_card_zV4Y6J",
         "promotion_card_pxnJGT",
