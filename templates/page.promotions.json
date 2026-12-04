@@ -152,19 +152,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_rwFQhP": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/5_0c4632e6-ad22-4230-b2a8-8ab8c947ecc9.png",
-            "promotion_title": "Coffrets des Fêtes",
-            "promotion_description": "<p>Économisez jusqu’à 40 % sur une sélection de coffrets des Fêtes et recevez gratuitement l’ensemble serre-tête nuage et poignets rouge Concept C à l’achat d’un coffret!&nbsp;</p>",
-            "promotion_link": "shopify://collections/coffrets",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_ekqhVi": {
           "type": "promotion_card",
           "settings": {
@@ -242,7 +229,6 @@
         "promotion_card_NB9hyT",
         "promotion_card_k8ftTc",
         "promotion_card_fdznYm",
-        "promotion_card_rwFQhP",
         "promotion_card_ekqhVi",
         "promotion_card_U3wzeX",
         "promotion_card_FWmhf9",
