@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "show_title": true,
         "page_width": "xs"
       }
@@ -39,6 +40,7 @@
         "subheading_xRfYwy"
       ],
       "settings": {
+        "color_scheme": "",
         "image_size": "xs",
         "image": "shopify://shop_images/Design_sans_titre_43.png",
         "allow_transparent_header": false,
@@ -79,7 +81,7 @@
         "richtext_EdEg9W": {
           "type": "richtext",
           "settings": {
-            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 20:00<br/>Vendredi: 9:30 -20:00<br/>Samedi: 9:30 - 17:00<br/>Dimanche: 11:00 - 16:00</p>"
+            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 20:00<br/>Vendredi: 9:30 -20:00<br/>Samedi: 9:30 - 17:00<br/>Dimanche: 11:00 - 16:00</p><p><strong>*** Fermeture exceptionnelle à 16 h 30 le samedi 5 décembre pour le party des Fêtes de l’équipe.</strong><br/><br/></p>"
           }
         }
       },
@@ -90,6 +92,7 @@
         "richtext_EdEg9W"
       ],
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": true,
         "image": "shopify://shop_images/Design_sans_titre_38_08b453cd-cb67-4ba0-9fdc-e8e0d6a15e34.png",
         "mobile_image": "shopify://shop_images/Design_sans_titre_45.png",
@@ -121,6 +124,7 @@
       ],
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "image_size": "lg",
         "image": "shopify://shop_images/Design_sans_titre_43_2efd18e3-ba72-41ad-b4f8-d8304e5e41f6.png",
         "content_width": "sm",
@@ -132,6 +136,7 @@
       "type": "custom-liquid",
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": false,
         "remove_vertical_spacing": false,
         "remove_horizontal_spacing": false,
@@ -154,6 +159,7 @@
         "heading_AfVfwU"
       ],
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": true,
         "content_width": "xs",
         "text_position": "center",
@@ -214,6 +220,7 @@
         "item_mdVTeh"
       ],
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": false,
         "stack_on_mobile": true,
         "icon_color": "",
@@ -227,9 +234,11 @@
         "template--16369710563479__7065db9f-b05b-4105-a625-2959102ea5ac-image-1": {
           "type": "image",
           "settings": {
+            "color_scheme": "",
             "image": "shopify://shop_images/DSCF7792_3bb12fb0-7a41-49a0-aa2a-12ddac647fdd.jpg",
             "column_count": "8",
             "row_count": 2,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -244,9 +253,11 @@
         "template--16369710563479__7065db9f-b05b-4105-a625-2959102ea5ac-image-2": {
           "type": "image",
           "settings": {
+            "color_scheme": "",
             "image": "shopify://shop_images/DSCF7779_e1eb36a6-90e1-43ee-b54c-c99c055c555c.jpg",
             "column_count": "4",
             "row_count": 1,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -261,9 +272,11 @@
         "template--16369710563479__7065db9f-b05b-4105-a625-2959102ea5ac-image-3": {
           "type": "image",
           "settings": {
+            "color_scheme": "",
             "image": "shopify://shop_images/DSCF7806.jpg",
             "column_count": "4",
             "row_count": 1,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -282,6 +295,7 @@
         "template--16369710563479__7065db9f-b05b-4105-a625-2959102ea5ac-image-3"
       ],
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": false,
         "desktop_row_height": 240,
         "mobile_row_height": 180,
@@ -289,6 +303,7 @@
         "spacing": "xs",
         "subheading": "",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
@@ -344,6 +359,7 @@
       ],
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "separate_section_with_border": true,
         "columns_per_row": 4,
         "stack_on_mobile": true,
@@ -353,6 +369,7 @@
         "spacing": "sm",
         "subheading": "Nos produits et services",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
@@ -378,6 +395,7 @@
       ],
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "image_size": "lg",
         "content_width": "sm",
         "enable_parallax": true,
@@ -407,6 +425,7 @@
       ],
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "image_size": "auto",
         "allow_transparent_header": false,
         "reveal_on_scroll": true,
@@ -440,6 +459,7 @@
       ],
       "disabled": true,
       "settings": {
+        "color_scheme": "",
         "reveal_on_scroll": true,
         "separate_section_with_border": true,
         "media_position_desktop": "before_text",
@@ -451,6 +471,7 @@
         "text_alignment": "center",
         "subheading": "About",
         "title": "S'il y a quelque chose encore à dire en images",
+        "heading_style": "h3",
         "content": "<p>Write some content about your products, collections or brand. Use image or video to create an impactful layout.</p>",
         "button_1_text": "",
         "button_1_link": "",
