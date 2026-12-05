@@ -81,7 +81,7 @@
         "richtext_EdEg9W": {
           "type": "richtext",
           "settings": {
-            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 20:00<br/>Vendredi: 9:30 -20:00<br/>Samedi: 9:30 - 17:00<br/>Dimanche: 10:00 - 16:00</p>"
+            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 20:00<br/>Vendredi: 9:30 -20:00<br/>Samedi: 9:30 - 17:00<br/>Dimanche: 10:00 - 16:00</p><p><strong>*** Fermeture exceptionnelle à 13 h 30 le samedi 5 décembre pour le party des Fêtes de l’équipe.</strong><br/></p>"
           }
         }
       },
@@ -240,6 +240,7 @@
             "image": "shopify://shop_images/Sans_titre_1600_x_1600_px.png",
             "column_count": "8",
             "row_count": 2,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -259,6 +260,7 @@
             "image": "shopify://shop_images/Sans_titre_1600_x_1600_px.png",
             "column_count": "4",
             "row_count": 1,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -278,6 +280,7 @@
             "image": "shopify://shop_images/DSCF7806.jpg",
             "column_count": "4",
             "row_count": 1,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -304,6 +307,7 @@
         "spacing": "xs",
         "subheading": "",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
@@ -369,6 +373,7 @@
         "spacing": "sm",
         "subheading": "Nos produits et services",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
@@ -470,6 +475,7 @@
         "text_alignment": "center",
         "subheading": "About",
         "title": "S'il y a quelque chose encore à dire en images",
+        "heading_style": "h3",
         "content": "<p>Write some content about your products, collections or brand. Use image or video to create an impactful layout.</p>",
         "button_1_text": "",
         "button_1_link": "",
