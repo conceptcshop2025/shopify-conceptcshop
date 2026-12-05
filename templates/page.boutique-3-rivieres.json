@@ -175,7 +175,7 @@
         "richtext_RcAjGT": {
           "type": "richtext",
           "settings": {
-            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 19:00<br/>Vendredi: 9:30 -19:00<br/>Samedi: 9:00 - 17:00<br/>Dimanche: 11:00 - 16:00</p>"
+            "content": "<p><strong>Heures d'ouvertures</strong><br/>Lundi: 9:30 - 17:30<br/>Mardi: 9:30 - 17:30<br/>Mercredi: 9:30 - 17:30<br/>Jeudi: 9:30 - 19:00<br/>Vendredi: 9:30 -19:00<br/>Samedi: 9:00 - 17:00<br/>Dimanche: 11:00 - 16:00</p><p><strong>*** Fermeture exceptionnelle à 15h00 le samedi 5 décembre pour le party des Fêtes de l’équipe.</strong></p>"
           }
         }
       },
@@ -289,6 +289,7 @@
             "image": "shopify://shop_images/Design_sans_titre_-_2024-02-19T165734.048.png",
             "column_count": "8",
             "row_count": 2,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -307,6 +308,7 @@
             "image": "shopify://shop_images/Succursale_TR_1.jpg",
             "column_count": "4",
             "row_count": 2,
+            "add_padding": false,
             "title": "",
             "heading_tag": "h4",
             "content": "",
@@ -332,6 +334,7 @@
         "spacing": "md",
         "subheading": "",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     }
