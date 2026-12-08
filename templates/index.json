@@ -459,27 +459,13 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_zV4Y6J": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/15_0c2af10c-cd8e-4c6e-922e-7ecb416f4945.png",
-            "promotion_title": "25% de rabais",
-            "promotion_description": "<p>Découvrez l’univers coloré d’Amika : des soins et des essentiels coiffants pour hydrater, apporter du volume ou maîtriser les frisottis, selon les besoins de vos cheveux.</p>",
-            "promotion_link": "shopify://collections/amika",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
         "promotion_card_FGiEbd",
         "promotion_card_xAfEah",
         "promotion_card_9DbyhL",
-        "promotion_card_pxnJGT",
-        "promotion_card_zV4Y6J"
+        "promotion_card_pxnJGT"
       ],
       "name": "# Promotions list",
       "settings": {
