@@ -16,7 +16,7 @@
           "type": "question",
           "settings": {
             "question": "<strong>Quelles sont les heures d’ouverture du service client?</strong>",
-            "answer": "<p>Notre service client est disponible du lundi au vendredi, de 8 h à 16 h, à l’exception des jours fériés. Les messages reçus lorsque le service est fermé seront traités dès la réouverture.</p>"
+            "answer": "<p>Notre équipe du service client est là pour vous accompagner du lundi au vendredi, de 8 h à 16 h, à l’exception des jours fériés.</p><p>Si vous nous écrivez en dehors de nos heures d’ouverture, soyez sans crainte, votre message sera pris en charge dès notre retour. Nous vous répondrons avec plaisir dans les meilleurs délais.</p>"
           }
         },
         "question-1": {
@@ -101,6 +101,7 @@
         "show_categories": false,
         "subheading": "",
         "title": "FAQ",
+        "heading_style": "h2",
         "content": ""
       }
     }
