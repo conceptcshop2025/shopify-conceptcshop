@@ -22,8 +22,8 @@
         "question-1": {
           "type": "question",
           "settings": {
-            "question": "<strong>Délais de livraison</strong> ",
-            "answer": "<p>Nous offrons une expédition en colis accéléré en 1-5 jours ouvrables* (sauf indication contraire sur la page du produit) </p><p>La livraison est <strong>GRATUITE</strong> pour toutes les commandes <strong>59 $ et plus (avant taxes) </strong>Ce seuil doit être atteint en utilisant un code promo. </p><p>* jours ouvrables (lundi au vendredi, à l'exception des jours fériés). </p>"
+            "question": "<strong>Délais de livraison</strong>&nbsp;",
+            "answer": "<p>Nous préparons et expédions vos commandes en colis accéléré dans un délai de <strong>1 à 5 jours ouvrables</strong>*, sauf indication contraire sur la page du produit.</p><p>Profitez de la <strong>livraison GRATUITE pour toute commande de 59 $ et plus avant taxes.</strong> Ce montant doit être atteint après l’application des rabais et des codes promotionnels.</p><p>Dès que votre commande sera expédiée, vous recevrez un courriel de confirmation contenant votre numéro de suivi afin de suivre votre colis jusqu’à sa destination.</p><p><em>Les jours ouvrables sont du lundi au vendredi, à l’exception des jours fériés.</em></p>"
           }
         },
         "question-2": {
