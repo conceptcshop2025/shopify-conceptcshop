@@ -394,12 +394,12 @@
       },
       "scheme-2451af5d-5805-4a88-a219-e94e6d2a98de": {
         "settings": {
-          "background": "#470201",
+          "background": "#8B1117",
           "background_gradient": "",
           "text_color": "#f0eedd",
-          "primary_button_background": "#470201",
+          "primary_button_background": "#8B1117",
           "primary_button_text_color": "#f0eedd",
-          "circle_button_background": "#470201",
+          "circle_button_background": "#8B1117",
           "circle_button_icon": "#f0eedd"
         }
       },

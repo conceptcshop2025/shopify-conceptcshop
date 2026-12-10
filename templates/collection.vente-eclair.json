@@ -16,7 +16,7 @@
       ],
       "settings": {
         "color_scheme": "scheme-c7b29e64-3e26-4e34-b168-8d5e55da1244",
-        "image": "shopify://shop_images/Desk_Haut_Collection_Vente_Printaniere_950da6d9-ab9e-464b-bdcc-d978dc38dc78.png",
+        "image": "shopify://shop_images/Desk_Haut_Collection_Extra_10_decembre.png",
         "mobile_image": "shopify://shop_images/Haut_de_Collection_Vente_Eclair_2026_750_x_300_px_be0c0581-dfa6-4d6f-ac0a-0262ff4d6671.png",
         "image_size": "auto",
         "allow_transparent_header": false,
@@ -37,6 +37,7 @@
       "blocks": {
         "question_AMGJYX": {
           "type": "question",
+          "disabled": true,
           "settings": {
             "question": "<strong>Termes et Conditions</strong>",
             "answer": "<p>EXTRA 10% de rabais sur presque TOUT! &nbsp;La promotion est valide du 14 au 15 décembre à 23h59.</p><p><strong>CODE PROMO = DEC10</strong></p><p>Certaines marques et promotions sont exclues de l’offre. Voici les exclusions :</p><ul><li>Kérastase</li><li>Shu Uemura</li><li>SteamPod 4 et AirLight Pro</li></ul><p></p><p><em>Le code promotionnel doit être appliqué au panier pour profiter de l’offre. Les codes promotionnels ne sont pas cumulables. Certaines conditions s’appliquent.</em></p>"
