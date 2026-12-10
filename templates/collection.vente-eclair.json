@@ -27,6 +27,7 @@
         "show_collection_description": false,
         "show_breadcrumb": true,
         "content_width": "xs",
+        "text_alignment": "center",
         "overlay_color": "#000000",
         "overlay_opacity": 0
       }
@@ -38,11 +39,12 @@
           "type": "question",
           "settings": {
             "question": "<strong>Termes et Conditions</strong>",
-            "answer": "<p>La promotion est valide du 5 au 9 novembre à 23h59.</p><p>Profitez de 15 % de rabais à l’achat de 150 $ ou de 20 % de rabais à l’achat de 200 $!</p><p>Certaines marques et promotions sont exclues de l’offre. Voici les exclusions :</p><ul><li>Kérastase (présentement à 11% de rabais)</li><li>Shu Uemura</li><li>Outils coiffants (déjà en promotion jusqu’à 40 % de rabais)</li><li>SteamPod 4 et AirLight Pro</li></ul><p></p><p><em>Le code promotionnel s’applique automatiquement au panier. Les rabais ne sont pas cumulables entre eux. Certaines conditions s’appliquent.</em></p>"
+            "answer": "<p>EXTRA 10% de rabais sur presque TOUT! &nbsp;La promotion est valide du 14 au 15 décembre à 23h59.</p><p><strong>CODE PROMO = DEC10</strong></p><p>Certaines marques et promotions sont exclues de l’offre. Voici les exclusions :</p><ul><li>Kérastase</li><li>Shu Uemura</li><li>SteamPod 4 et AirLight Pro</li></ul><p></p><p><em>Le code promotionnel doit être appliqué au panier pour profiter de l’offre. Les codes promotionnels ne sont pas cumulables. Certaines conditions s’appliquent.</em></p>"
           }
         },
         "question_pGWHdb": {
           "type": "question",
+          "disabled": true,
           "settings": {
             "question": "<strong>Cadeau avec achat Concept C</strong>",
             "answer": "<p>Recevez gratuitement l’Ensemble Serre-Tête Nuage et Poignets - Rouge de Concept C à l’achat de 150 $ et plus!</p><p><em>Certaines conditions s'appliquent. Offre valide jusqu’à épuisement des stocks.</em></p>"
@@ -60,6 +62,7 @@
         "show_categories": false,
         "subheading": "",
         "title": "",
+        "heading_style": "h2",
         "content": ""
       }
     },
