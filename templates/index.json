@@ -105,6 +105,19 @@
             "link_text": "magasiner"
           }
         },
+        "item_banner_MyaTFF": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
+            "background_color": "",
+            "title": "BOXING DAY",
+            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_color": "",
+            "link_url": "shopify://collections/boxing-day",
+            "link_text": "Magasiner"
+          }
+        },
         "item_banner_z4c4Yq": {
           "type": "item_banner",
           "settings": {
@@ -170,6 +183,7 @@
       },
       "block_order": [
         "item_banner_Kijkb4",
+        "item_banner_MyaTFF",
         "item_banner_z4c4Yq",
         "item_banner_mWGprk",
         "item_banner_RMgyNB",
