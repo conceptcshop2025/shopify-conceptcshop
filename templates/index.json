@@ -96,10 +96,10 @@
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Ilettre_Cyber_Monday_2026_1.png",
-            "background_color": "#252728",
-            "title": "<strong>CYBER MONDAY</strong>",
-            "description": "<p>5 produits à moitié prix, pour un temps limité! <strong>Jusqu’au 2 décembre, profitez de 50 % de rabais</strong> sur notre sélection beauté. À ce prix-là, mieux vaut ne pas attendre!</p>",
+            "image": "shopify://shop_images/Extra_10_2026_750_x_600_px_1.png",
+            "background_color": "#69715B",
+            "title": "<strong>EXTRA 10%</strong>",
+            "description": "<p>Du 14 au 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout le site avec le code DEC10! Seulement 48 heures pour gâter vos proches ou vous faire plaisir!</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/l-offre-du-moment",
             "link_text": "magasiner"
