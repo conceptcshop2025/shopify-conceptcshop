@@ -99,9 +99,9 @@
             "image": "shopify://shop_images/Extra_10_2026_750_x_600_px_1.png",
             "background_color": "#69715B",
             "title": "<strong>EXTRA 10%</strong>",
-            "description": "<p>Du 14 au 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout le site avec le code DEC10! Seulement 48 heures pour gâter vos proches ou vous faire plaisir!</p>",
+            "description": "<p>Du 14 au 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout le site avec le code <strong>DEC10 </strong>Seulement 48 heures pour gâter vos proches ou vous faire plaisir!</p>",
             "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/l-offre-du-moment",
+            "link_url": "shopify://collections/vente-eclair",
             "link_text": "magasiner"
           }
         },
