@@ -97,7 +97,7 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Extra_10_2026_750_x_600_px_1.png",
-            "background_color": "#69715B",
+            "background_color": "#69715b",
             "title": "<strong>EXTRA 10%</strong>",
             "description": "<p>Du 14 au 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout le site avec le code <strong>DEC10 </strong>Seulement 48 heures pour gâter vos proches ou vous faire plaisir!</p>",
             "text_color": "#f6f6f6",
@@ -424,7 +424,6 @@
       "blocks": {
         "promotion_card_hiLNnM": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_88536cdd-7736-4863-9c47-5b765a07f9eb.png",
             "promotion_title": "15 % de rabais!",
