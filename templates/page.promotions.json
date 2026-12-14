@@ -23,11 +23,10 @@
       "blocks": {
         "promotion_card_tRMCMB": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_1_1ad531b6-f255-4a56-acf8-d5f670fad765.png",
             "promotion_title": "EXTRA 10%",
-            "promotion_description": "<p>Du 14 au 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout le site avec le code <strong>DEC10 </strong>Seulement 48 heures pour gâter vos proches ou vous faire plaisir!</p>",
+            "promotion_description": "<p>Les 14 et 15 décembre, profitez de <strong>10 % de rabais supplémentaire</strong> sur (presque) tout avec le code <strong>DEC10</strong>! Seulement 48 h pour gâter vos proches ou vous faire plaisir!</p>",
             "promotion_link": "shopify://collections/vente-eclair",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
