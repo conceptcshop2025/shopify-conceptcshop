@@ -145,10 +145,10 @@
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_102cf9b3-139b-4b70-b9fe-756a7277744d.png",
+            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_35955629-67ff-4d70-83ff-40a1b610c79f.png",
             "background_color": "#69715b",
             "title": "<strong>COFFRETS DES FÊTES</strong>",
-            "description": "<p>Économisez jusqu’à 40 % sur une sélection de coffrets des Fêtes et recevez gratuitement l’ensemble serre-tête nuage et poignets rouge Concept C à l’achat d’un coffret!</p>",
+            "description": "<p>Économisez jusqu’à 40 % sur une sélection de coffrets de vos marques préférées, pour refaire vos réserves, vous gâter ou offrir en cadeau!</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/coffrets",
             "link_text": "magasiner"
@@ -166,19 +166,6 @@
             "link_url": "shopify://collections/coffre-a-outils-1",
             "link_text": "magasiner"
           }
-        },
-        "item_banner_LyENpw": {
-          "type": "item_banner",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_f7bf09f3-9f83-4c4a-b884-6cd8af61aef6.png",
-            "background_color": "#69715b",
-            "title": "&nbsp;<strong>UN COFFRET = UN CADEAU!</strong>",
-            "description": "<p><strong>Jusqu’à 40 % de rabais</strong> sur une sélection de coffrets des Fêtes de vos marques préférées et un cadeau gratuit à l’achat d’un coffret! L’occasion parfaite de refaire vos réserves!</p>",
-            "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/coffrets",
-            "link_text": "magasiner"
-          }
         }
       },
       "block_order": [
@@ -187,8 +174,7 @@
         "item_banner_z4c4Yq",
         "item_banner_mWGprk",
         "item_banner_RMgyNB",
-        "item_banner_ErkAzK",
-        "item_banner_LyENpw"
+        "item_banner_ErkAzK"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
       "settings": {
