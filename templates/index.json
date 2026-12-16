@@ -92,18 +92,6 @@
     "c_home_multi_banner_EHJpLw": {
       "type": "c-home-multi-banner",
       "blocks": {
-        "item_banner_Kijkb4": {
-          "type": "item_banner",
-          "settings": {
-            "image": "shopify://shop_images/Extra_10_2026_750_x_600_px_1.png",
-            "background_color": "#69715b",
-            "title": "<strong>EXTRA 10%</strong>",
-            "description": "<p>Les 14 & 15 décembre, profitez de <strong>10% de rabais supplémentaire</strong> sur (presque) tout avec le code <strong>DEC10 </strong>Seulement 48h pour gâter vos proches ou vous faire plaisir!</p>",
-            "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/vente-eclair",
-            "link_text": "magasiner"
-          }
-        },
         "item_banner_MyaTFF": {
           "type": "item_banner",
           "disabled": true,
@@ -143,7 +131,6 @@
         },
         "item_banner_RMgyNB": {
           "type": "item_banner",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_35955629-67ff-4d70-83ff-40a1b610c79f.png",
             "background_color": "#69715b",
@@ -169,7 +156,6 @@
         }
       },
       "block_order": [
-        "item_banner_Kijkb4",
         "item_banner_MyaTFF",
         "item_banner_z4c4Yq",
         "item_banner_mWGprk",
