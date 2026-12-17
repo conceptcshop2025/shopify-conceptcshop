@@ -60,20 +60,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_NB9hyT": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/7_35f440cf-8592-4d7c-a398-15da7bdedda6.png",
-            "promotion_title": "25% de rabais",
-            "promotion_description": "<p>La marque canadienne BOB est à 25 % de rabais. Découvrez ses soins et coiffants pour compléter votre routine capillaire.</p>",
-            "promotion_link": "shopify://collections/bob",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_k8ftTc": {
           "type": "promotion_card",
           "settings": {
@@ -164,20 +150,34 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_MnBgqe": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026.png",
+            "promotion_title": "30% de rabais",
+            "promotion_description": "<p>Préservez son éclat et offrez à vos cheveux l’hydratation et la douceur qu’ils méritent. Le moment parfait pour adopter votre routine ou refaire vos réserves.</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-14",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
         "promotion_card_WpkijQ",
         "promotion_card_YYtRYb",
         "promotion_card_FKybnQ",
-        "promotion_card_NB9hyT",
         "promotion_card_k8ftTc",
         "promotion_card_fdznYm",
         "promotion_card_ekqhVi",
         "promotion_card_U3wzeX",
         "promotion_card_FWmhf9",
         "promotion_card_zY6MaA",
-        "promotion_card_W7BpWz"
+        "promotion_card_W7BpWz",
+        "promotion_card_MnBgqe"
       ],
       "name": "# Promotions list",
       "settings": {
