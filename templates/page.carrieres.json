@@ -160,6 +160,7 @@
         },
         "item_788dDB": {
           "type": "item",
+          "disabled": true,
           "settings": {
             "icon": "picto-coffee",
             "icon_width": 24,
@@ -338,7 +339,7 @@
     "custom_liquid_BR3wDU": {
       "type": "custom-liquid",
       "custom_css": [
-        ".tap-area {background: #E4C0AE; border-radius: 8px; padding:5px;}"
+        ".tap-area {background: #e4c0ae; border-radius: 8px; padding: 5px;}"
       ],
       "name": "t:sections.custom_liquid.presets.custom_liquid.name",
       "settings": {
