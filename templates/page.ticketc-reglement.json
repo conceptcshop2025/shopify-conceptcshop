@@ -49,6 +49,36 @@
         "remove_vertical_spacing": true
       }
     },
+    "rich_text_dFDAMb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DxwkqB": {
+          "type": "heading",
+          "settings": {
+            "text": "Règlement du concours",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_Xa46wB": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h2>1. Lorem ipsum dolor</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet aliquet quam. Vivamus interdum dapibus quam id commodo. Proin justo massa, molestie a laoreet sit amet, finibus nec arcu. Aenean faucibus ornare hendrerit. Aenean arcu turpis, interdum eu lacus vel, fermentum vehicula dui. Pellentesque nec posuere urna, vel mattis orci. In a mi sodales, fermentum nibh ut, ullamcorper nunc. Pellentesque nec eleifend orci.</p><h2>2. Lorem ipsum dolor</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet aliquet quam. Vivamus interdum dapibus quam id commodo. Proin justo massa, molestie a laoreet sit amet, finibus nec arcu. Aenean faucibus ornare hendrerit. Aenean arcu turpis, interdum eu lacus vel, fermentum vehicula dui. Pellentesque nec posuere urna, vel mattis orci. In a mi sodales, fermentum nibh ut, ullamcorper nunc. Pellentesque nec eleifend orci.</p><h2><br/>3. Lorem ipsum dolor</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc sit amet aliquet quam. Vivamus interdum dapibus quam id commodo. Proin justo massa, molestie a laoreet sit amet, finibus nec arcu. Aenean faucibus ornare hendrerit. Aenean arcu turpis, interdum eu lacus vel, fermentum vehicula dui. Pellentesque nec posuere urna, vel mattis orci. In a mi sodales, fermentum nibh ut, ullamcorper nunc. Pellentesque nec eleifend orci.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DxwkqB",
+        "richtext_Xa46wB"
+      ],
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "content_width": "md",
+        "text_position": "start",
+        "remove_vertical_spacing": false
+      }
+    },
     "faq_4KdwFh": {
       "type": "faq",
       "blocks": {
@@ -95,6 +125,7 @@
   "order": [
     "main",
     "image_with_text_block_tJV9eL",
+    "rich_text_dFDAMb",
     "faq_4KdwFh"
   ]
 }
