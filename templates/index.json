@@ -121,10 +121,10 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
-            "background_color": "",
+            "background_color": "#69715B",
             "title": "BOXING DAY",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "text_color": "",
+            "description": "<p>Profitez de 20 % de rabais sur presque tout et économisez encore plus sur les prix déjà réduits des sections Soldes, Liquidation et Coffrets!</p>",
+            "text_color": "#F6F6F6",
             "link_url": "shopify://collections/boxing-day",
             "link_text": "Magasiner"
           }
