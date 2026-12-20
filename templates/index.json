@@ -92,19 +92,6 @@
     "c_home_multi_banner_EHJpLw": {
       "type": "c-home-multi-banner",
       "blocks": {
-        "item_banner_MyaTFF": {
-          "type": "item_banner",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
-            "background_color": "",
-            "title": "BOXING DAY",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "text_color": "",
-            "link_url": "shopify://collections/boxing-day",
-            "link_text": "Magasiner"
-          }
-        },
         "item_banner_z4c4Yq": {
           "type": "item_banner",
           "settings": {
@@ -129,6 +116,19 @@
             "link_text": "magasiner"
           }
         },
+        "item_banner_MyaTFF": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
+            "background_color": "",
+            "title": "BOXING DAY",
+            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_color": "",
+            "link_url": "shopify://collections/boxing-day",
+            "link_text": "Magasiner"
+          }
+        },
         "item_banner_RMgyNB": {
           "type": "item_banner",
           "settings": {
@@ -138,6 +138,19 @@
             "description": "<p>Économisez jusqu’à 40 % sur une sélection de coffrets de vos marques préférées, pour refaire vos réserves, vous gâter ou offrir en cadeau!</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/coffrets",
+            "link_text": "magasiner"
+          }
+        },
+        "item_banner_GwFATX": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_867cad6b-8c5a-4302-85d6-6f11fc7ae032.png",
+            "background_color": "#69715B",
+            "title": "<strong>SOLDES</strong>",
+            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_color": "#F6F6F6",
+            "link_url": "shopify://collections/soldes",
             "link_text": "magasiner"
           }
         },
@@ -156,10 +169,11 @@
         }
       },
       "block_order": [
-        "item_banner_MyaTFF",
         "item_banner_z4c4Yq",
         "item_banner_mWGprk",
+        "item_banner_MyaTFF",
         "item_banner_RMgyNB",
+        "item_banner_GwFATX",
         "item_banner_ErkAzK"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
