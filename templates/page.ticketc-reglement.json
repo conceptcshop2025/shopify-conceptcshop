@@ -12,12 +12,89 @@
     "main": {
       "type": "main-page",
       "settings": {
+        "color_scheme": "",
         "show_title": true,
         "page_width": "xs"
+      }
+    },
+    "image_with_text_block_tJV9eL": {
+      "type": "image-with-text-block",
+      "blocks": {
+        "subheading_WLH9HY": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text block"
+          }
+        },
+        "richtext_npajnz": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Add your own custom content to give more information about your store, availability details...</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_WLH9HY",
+        "richtext_npajnz"
+      ],
+      "name": "t:sections.image_with_text_block.presets.image_with_text_block.name",
+      "settings": {
+        "color_scheme": "",
+        "image_size": "xs",
+        "image": "shopify://shop_images/4_47634f2b-b230-4648-bc88-dc494a338bdd.png",
+        "content_width": "sm",
+        "enable_parallax": true,
+        "remove_vertical_spacing": true
+      }
+    },
+    "faq_4KdwFh": {
+      "type": "faq",
+      "blocks": {
+        "category_hzkQVr": {
+          "type": "category",
+          "settings": {
+            "title": "Conditions",
+            "icon": "none",
+            "icon_width": 16
+          }
+        },
+        "question_Fzb3ig": {
+          "type": "question",
+          "settings": {
+            "question": "Do you ship overseas?",
+            "answer": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout. We run discounts and promotions all year, so stay tuned for exclusive deals.</p>"
+          }
+        },
+        "question_GTyU6N": {
+          "type": "question",
+          "settings": {
+            "question": "How long will it take to get my orders?",
+            "answer": "<p>It depends on where you are. Orders processed here will take 5-7 business days to arrive. Overseas deliveries can take anywhere from 7-16 days. Delivery details will be provided in your confirmation email.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_hzkQVr",
+        "question_Fzb3ig",
+        "question_GTyU6N"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "show_categories": false,
+        "subheading": "",
+        "title": "Règlement du concours",
+        "heading_style": "h2",
+        "content": ""
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "image_with_text_block_tJV9eL",
+    "faq_4KdwFh"
   ]
 }
