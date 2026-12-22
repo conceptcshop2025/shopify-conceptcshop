@@ -145,9 +145,9 @@
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_1_1206a860-c8b1-4990-a5a2-eb721a0a206e.png",
+            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_1.png",
             "background_color": "#69715b",
-            "title": "<strong>SOLDES</strong>",
+            "title": "<strong>20% DE RABAIS</strong>",
             "description": "<p>Jusqu’à 60 % de rabais sur une sélection de produits professionnels! Vos favoris et de belles découvertes à petits prix.</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/soldes",
