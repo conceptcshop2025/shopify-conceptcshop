@@ -148,9 +148,9 @@
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_1.png",
             "background_color": "#69715b",
             "title": "<strong>20% DE RABAIS</strong>",
-            "description": "<p>Jusqu’à 60 % de rabais sur une sélection de produits professionnels! Vos favoris et de belles découvertes à petits prix.</p>",
+            "description": "<p>Nos coups de cœur, bientôt les vôtres! Profitez de 20 % de rabais sur nos favoris Shu Uemura, des soins qu’on aime autant utiliser que vous recommander.</p>",
             "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/soldes",
+            "link_url": "shopify://collections/promo-du-moment-6",
             "link_text": "magasiner"
           }
         },
