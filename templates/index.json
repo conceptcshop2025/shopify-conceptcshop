@@ -159,10 +159,10 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_3.png",
-            "background_color": "#e0b7be",
+            "background_color": "#69715B",
             "title": "<strong>PROMO OUTILS&nbsp;</strong>",
             "description": "<p>Jusqu’à 40 % de rabais sur plus de 200 outils coiffants des marques GHD, T3, Avanti, Aria, Babyliss, Hot Tools, CHI et Amika!</p>",
-            "text_color": "#13120f",
+            "text_color": "#F6F6F6",
             "link_url": "shopify://collections/coffre-a-outils-1",
             "link_text": "magasiner"
           }
