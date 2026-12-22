@@ -198,6 +198,20 @@
     "custom_promotions_list_zDYMHA": {
       "type": "custom-promotions-list",
       "blocks": {
+        "promotion_card_rqQGyk": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_a93750c2-8cd6-4e6f-abb2-5fb77e049f55.png",
+            "promotion_title": "Boxing Day Kérastase",
+            "promotion_description": "<p>Vos soins favoris, deux cadeaux en plus! Recevez une trousse et un échantillon format deluxe gratuits à l’achat de 165 $ et plus de produits Kérastase.</p>",
+            "promotion_link": "shopify://collections/kerastase",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_YPWCbT": {
           "type": "promotion_card",
           "settings": {
@@ -278,6 +292,7 @@
         }
       },
       "block_order": [
+        "promotion_card_rqQGyk",
         "promotion_card_YPWCbT",
         "promotion_card_ckg4Fm",
         "promotion_card_4dMqKt",
