@@ -215,7 +215,6 @@
       "blocks": {
         "promotion_card_rqQGyk": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_a93750c2-8cd6-4e6f-abb2-5fb77e049f55.png",
             "promotion_title": "Boxing Day Kérastase",
