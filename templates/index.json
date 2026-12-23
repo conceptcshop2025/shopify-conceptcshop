@@ -159,10 +159,10 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_3.png",
-            "background_color": "#69715B",
+            "background_color": "#69715b",
             "title": "<strong>PROMO OUTILS&nbsp;</strong>",
             "description": "<p>Jusqu’à 40 % de rabais sur plus de 200 outils coiffants des marques GHD, T3, Avanti, Aria, Babyliss, Hot Tools, CHI et Amika!</p>",
-            "text_color": "#F6F6F6",
+            "text_color": "#f6f6f6",
             "link_url": "shopify://collections/coffre-a-outils-1",
             "link_text": "magasiner"
           }
@@ -424,7 +424,6 @@
         },
         "promotion_card_db8hwR": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_a93750c2-8cd6-4e6f-abb2-5fb77e049f55.png",
             "promotion_title": "Boxing Day Kérastase",
