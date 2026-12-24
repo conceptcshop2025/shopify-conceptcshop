@@ -410,7 +410,6 @@
       "blocks": {
         "promotion_card_k4MBzd": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026.png",
             "promotion_title": "30% de rabais",
@@ -448,32 +447,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_xAfEah": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_f3dff080-36c6-464d-be6f-75a9701105f6.png",
-            "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Retrouvez les accessoires Concept C pour faciliter votre routine et compléter vos coiffures. Des essentiels à s’offrir ou à glisser dans les bas de Noël!</p>",
-            "promotion_link": "shopify://collections/concept-c",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_pxnJGT": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_68f8386d-3980-4cc4-9737-91984fec38f6.png",
-            "promotion_title": "25% de rabais",
-            "promotion_description": "<p>Retrouvez vos essentiels K18 pour prendre soin des cheveux abîmés, réduire la casse et retrouver douceur et force.</p>",
-            "promotion_link": "shopify://collections/k18",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_TDNxAW": {
           "type": "promotion_card",
           "settings": {
@@ -492,8 +465,6 @@
         "promotion_card_k4MBzd",
         "promotion_card_db8hwR",
         "promotion_card_FGiEbd",
-        "promotion_card_xAfEah",
-        "promotion_card_pxnJGT",
         "promotion_card_TDNxAW"
       ],
       "name": "# Promotions list",
