@@ -92,6 +92,18 @@
     "c_home_multi_banner_EHJpLw": {
       "type": "c-home-multi-banner",
       "blocks": {
+        "item_banner_MyaTFF": {
+          "type": "item_banner",
+          "settings": {
+            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
+            "background_color": "#69715b",
+            "title": "BOXING DAY",
+            "description": "<p>Profitez de 20 % de rabais sur presque tout et économisez encore plus sur les prix déjà réduits des sections Soldes, Liquidation et Coffrets!</p>",
+            "text_color": "#f6f6f6",
+            "link_url": "shopify://collections/boxing-day",
+            "link_text": "Magasiner"
+          }
+        },
         "item_banner_GwFATX": {
           "type": "item_banner",
           "settings": {
@@ -102,19 +114,6 @@
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/promo-du-moment-6",
             "link_text": "magasiner"
-          }
-        },
-        "item_banner_MyaTFF": {
-          "type": "item_banner",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px.png",
-            "background_color": "#69715b",
-            "title": "BOXING DAY",
-            "description": "<p>Profitez de 20 % de rabais sur presque tout et économisez encore plus sur les prix déjà réduits des sections Soldes, Liquidation et Coffrets!</p>",
-            "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/boxing-day",
-            "link_text": "Magasiner"
           }
         },
         "item_banner_RMgyNB": {
@@ -131,6 +130,7 @@
         },
         "item_banner_ErkAzK": {
           "type": "item_banner",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_3.png",
             "background_color": "#69715b",
@@ -143,8 +143,8 @@
         }
       },
       "block_order": [
-        "item_banner_GwFATX",
         "item_banner_MyaTFF",
+        "item_banner_GwFATX",
         "item_banner_RMgyNB",
         "item_banner_ErkAzK"
       ],
