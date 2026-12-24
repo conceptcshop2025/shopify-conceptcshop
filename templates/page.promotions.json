@@ -112,19 +112,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_zY6MaA": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026.png",
-            "promotion_title": "Les Jours C!",
-            "promotion_description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore.</p>",
-            "promotion_link": "shopify://collections/les-jours-c",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_W7BpWz": {
           "type": "promotion_card",
           "settings": {
@@ -189,7 +176,6 @@
         "promotion_card_ekqhVi",
         "promotion_card_U3wzeX",
         "promotion_card_FWmhf9",
-        "promotion_card_zY6MaA",
         "promotion_card_W7BpWz",
         "promotion_card_MnBgqe",
         "promotion_card_KjaEaF",
