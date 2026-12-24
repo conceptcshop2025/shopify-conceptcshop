@@ -21,19 +21,6 @@
     "custom_promotions_list_zWBgwM": {
       "type": "custom-promotions-list",
       "blocks": {
-        "promotion_card_YYtRYb": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_68f8386d-3980-4cc4-9737-91984fec38f6.png",
-            "promotion_title": "25% de rabais",
-            "promotion_description": "<p>Retrouvez vos essentiels K18 pour prendre soin des cheveux abîmés, réduire la casse et retrouver douceur et force.</p>",
-            "promotion_link": "shopify://collections/k18",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_FKybnQ": {
           "type": "promotion_card",
           "settings": {
@@ -41,45 +28,6 @@
             "promotion_title": "30 % de rabais",
             "promotion_description": "<p>Retrouvez les accessoires Concept C pour faciliter votre routine et compléter vos coiffures. Des essentiels à s’offrir ou à glisser dans les bas de Noël!</p>",
             "promotion_link": "shopify://collections/concept-c",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_k8ftTc": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/4_47634f2b-b230-4648-bc88-dc494a338bdd.png",
-            "promotion_title": "Bas de Noël",
-            "promotion_description": "<p>Un petit cadeau en plus pour les Fêtes! Recevez une pochette GRATUITE à l’achat de 45 $ de nos essentiels beauté parfaits pour remplir les bas de Noël!</p>",
-            "promotion_link": "shopify://collections/bas-de-noel-1",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_fdznYm": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_912c7ea0-de82-4520-ab5b-876af2514dc0.png",
-            "promotion_title": "40% de rabais",
-            "promotion_description": "<p>Profitez de 40 % de rabais sur la cure Triphasic Reactional de René Furterer, un traitement ciblé pour aider à freiner la chute de cheveux réactionnelle et retrouver de la densité.</p>",
-            "promotion_link": "shopify://products/rene-furterer-coffret-triphasic-reactional-cure-complete-mars-2025",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_ekqhVi": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_7.png",
-            "promotion_title": "15% de rabais",
-            "promotion_description": "<p>Profitez de 15 % de rabais sur nos fiertés québécoises : Groom, Lolo, Laboratoires Druide, Cocooning Love, BKIND, Soja & Co et NUDA. De belles découvertes d’ici à intégrer à votre routine ou à offrir!</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-12",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
             "expiration_month": "01",
@@ -99,13 +47,39 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_FWmhf9": {
+        "promotion_card_MnBgqe": {
           "type": "promotion_card",
           "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_690c49c1-27d3-4a52-aad6-da07093ee5f5.png",
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026.png",
             "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Acidic Grow Full de Redken pour des cheveux plus épais, plus denses et plus forts! En prime, recevez un échantillon gratuit à l’achat d’un produit.</p>",
-            "promotion_link": "shopify://collections/offre-a-decouvrir",
+            "promotion_description": "<p>Préservez son éclat et offrez à vos cheveux l’hydratation et la douceur qu’ils méritent. Le moment parfait pour adopter votre routine ou refaire vos réserves.</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-14",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
+        "promotion_card_e7ya7H": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_1.png",
+            "promotion_title": "20% de rabais",
+            "promotion_description": "<p>Vos essentiels pour une peau propre, fraîche et hydratée! Retrouvez les gammes Osmoclean et Eau Cellulaire d’Esthederm à prix réduit.</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-9",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
+        "promotion_card_KjaEaF": {
+          "type": "promotion_card",
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_f4bcd944-59ea-4b41-89a1-8109766da27e.png",
+            "promotion_title": "20% de rabais",
+            "promotion_description": "<p>Nos coups de cœur, bientôt les vôtres! Profitez de 20 % de rabais sur nos favoris Shu Uemura, des soins qu’on aime autant utiliser que vous recommander.</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-6",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
             "expiration_month": "01",
@@ -124,62 +98,15 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_MnBgqe": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026.png",
-            "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Préservez son éclat et offrez à vos cheveux l’hydratation et la douceur qu’ils méritent. Le moment parfait pour adopter votre routine ou refaire vos réserves.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-14",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_KjaEaF": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_f4bcd944-59ea-4b41-89a1-8109766da27e.png",
-            "promotion_title": "20% de rabais",
-            "promotion_description": "<p>Nos coups de cœur, bientôt les vôtres! Profitez de 20 % de rabais sur nos favoris Shu Uemura, des soins qu’on aime autant utiliser que vous recommander.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-6",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
-        "promotion_card_e7ya7H": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Boxing_Week_2026_1.png",
-            "promotion_title": "20% de rabais",
-            "promotion_description": "<p>Vos essentiels pour une peau propre, fraîche et hydratée! Retrouvez les gammes Osmoclean et Eau Cellulaire d’Esthederm à prix réduit.</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-9",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
-        "promotion_card_YYtRYb",
         "promotion_card_FKybnQ",
-        "promotion_card_k8ftTc",
-        "promotion_card_fdznYm",
-        "promotion_card_ekqhVi",
         "promotion_card_U3wzeX",
-        "promotion_card_FWmhf9",
-        "promotion_card_W7BpWz",
         "promotion_card_MnBgqe",
+        "promotion_card_e7ya7H",
         "promotion_card_KjaEaF",
-        "promotion_card_e7ya7H"
+        "promotion_card_W7BpWz"
       ],
       "name": "# Promotions list",
       "settings": {
