@@ -104,31 +104,6 @@
             "link_text": "magasiner"
           }
         },
-        "item_banner_z4c4Yq": {
-          "type": "item_banner",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px.png",
-            "background_color": "#69715b",
-            "title": "<strong>LES JOURS C!</strong>",
-            "description": "<p><strong>Jusqu’à 50 % de rabais sur les meilleurs vendeurs de 2026</strong> pendant les Jours C! Retrouvez une sélection de vos favoris signés Redken, Kérastase, L’Oréal Professionnel, Amika, K18 et plus encore!</p>",
-            "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/les-jours-c",
-            "link_text": "magasiner"
-          }
-        },
-        "item_banner_mWGprk": {
-          "type": "item_banner",
-          "settings": {
-            "image": "shopify://shop_images/Front_Site_Decembre_750_x_600_px_2.png",
-            "background_color": "#69715b",
-            "title": "<strong>BAS DE NOËL</strong>",
-            "description": "<p>Un petit cadeau en plus pour les Fêtes! Recevez une pochette GRATUITE à l’achat de 45 $ de nos essentiels beauté parfaits pour remplir les bas de Noël!</p>",
-            "text_color": "#f6f6f6",
-            "link_url": "shopify://collections/bas-de-noel-1",
-            "link_text": "magasiner"
-          }
-        },
         "item_banner_MyaTFF": {
           "type": "item_banner",
           "disabled": true,
@@ -156,7 +131,6 @@
         },
         "item_banner_ErkAzK": {
           "type": "item_banner",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Front_Site_Boxing_Day_2026_750_x_600_px_3.png",
             "background_color": "#69715b",
@@ -170,8 +144,6 @@
       },
       "block_order": [
         "item_banner_GwFATX",
-        "item_banner_z4c4Yq",
-        "item_banner_mWGprk",
         "item_banner_MyaTFF",
         "item_banner_RMgyNB",
         "item_banner_ErkAzK"
@@ -459,27 +431,13 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
-        },
-        "promotion_card_TDNxAW": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_24e140e1-6ada-4577-9b9c-c51d9300d052.png",
-            "promotion_title": "30% de rabais",
-            "promotion_description": "<p>Acidic Grow Full de Redken pour des cheveux plus épais, plus denses et plus forts! En prime, recevez un échantillon gratuit à l’achat d’un produit.</p>",
-            "promotion_link": "shopify://collections/offre-a-decouvrir",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
         }
       },
       "block_order": [
         "promotion_card_k4MBzd",
         "promotion_card_db8hwR",
         "promotion_card_FGiEbd",
-        "promotion_card_eRPPB3",
-        "promotion_card_TDNxAW"
+        "promotion_card_eRPPB3"
       ],
       "name": "# Promotions list",
       "settings": {
