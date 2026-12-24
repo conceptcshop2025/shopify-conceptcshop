@@ -165,19 +165,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_4dMqKt": {
-          "type": "promotion_card",
-          "settings": {
-            "promotion_image": "shopify://shop_images/20_700b25ee-8f71-407c-aa23-6495fd4044bb.png",
-            "promotion_title": "Cadeau Pureology",
-            "promotion_description": "<p>À l’achat de 100 $ de produits Pureology, obtenez gratuitement le masque traitement Strength Cure 30 ml!</p>",
-            "promotion_link": "shopify://collections/pureology",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_T7n7NW": {
           "type": "promotion_card",
           "settings": {
@@ -222,7 +209,6 @@
         "promotion_card_rqQGyk",
         "promotion_card_rCPVT7",
         "promotion_card_ckg4Fm",
-        "promotion_card_4dMqKt",
         "promotion_card_T7n7NW",
         "promotion_card_tpGh3E",
         "promotion_card_8dRH8e"
