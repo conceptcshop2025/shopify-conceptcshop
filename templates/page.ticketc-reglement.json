@@ -39,6 +39,7 @@
         "subheading_WLH9HY",
         "richtext_npajnz"
       ],
+      "disabled": true,
       "name": "t:sections.image_with_text_block.presets.image_with_text_block.name",
       "settings": {
         "color_scheme": "",
