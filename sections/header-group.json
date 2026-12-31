@@ -62,7 +62,7 @@
         "heading_font_size": 20,
         "content": "<p>sur presque tout</p>",
         "content_font_size": 10,
-        "content_gap": 14,
+        "content_gap": 6,
         "text_alignment": "center",
         "button_link": "",
         "button_text": "",
