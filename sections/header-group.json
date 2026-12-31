@@ -79,7 +79,7 @@
         "countdown_text_color": "",
         "flip_background": "#ffffff",
         "flip_background_opacity": 100,
-        "flip_text_color": "#181818",
+        "flip_text_color": "#F6F6F6",
         "overlay_color": "#ffffff",
         "overlay_opacity": 30
       }
