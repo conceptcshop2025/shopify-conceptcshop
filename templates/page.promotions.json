@@ -99,6 +99,20 @@
             "expiration_day": "01"
           }
         },
+        "promotion_card_47WTU8": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_becc397d-f8ca-4550-990f-072dc907ff20.png",
+            "promotion_title": "Extra 10% de rabais",
+            "promotion_description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
+            "promotion_link": "shopify://collections/coffrets",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
         "promotion_card_QAekpA": {
           "type": "promotion_card",
           "disabled": true,
@@ -127,20 +141,6 @@
             "expiration_day": "01"
           }
         },
-        "promotion_card_pPkPkp": {
-          "type": "promotion_card",
-          "disabled": true,
-          "settings": {
-            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1.png",
-            "promotion_title": "Blitz d'Économies XXL",
-            "promotion_description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : <strong>économisez jusqu’à 70 %</strong> sur une sélection de marques et produits favoris!</p>",
-            "promotion_link": "shopify://collections/promo-du-moment-13",
-            "promotion_link_text": "Voir plus",
-            "card_with_expiration": false,
-            "expiration_month": "01",
-            "expiration_day": "01"
-          }
-        },
         "promotion_card_L7hJ89": {
           "type": "promotion_card",
           "disabled": true,
@@ -149,6 +149,20 @@
             "promotion_title": "25% de rabais",
             "promotion_description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
             "promotion_link": "shopify://collections/design-me",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
+        },
+        "promotion_card_pPkPkp": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1.png",
+            "promotion_title": "Blitz d'Économies XXL",
+            "promotion_description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : <strong>économisez jusqu’à 70 %</strong> sur une sélection de marques et produits favoris!</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-13",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
             "expiration_month": "01",
@@ -163,10 +177,11 @@
         "promotion_card_KjaEaF",
         "promotion_card_Bmi3gP",
         "promotion_card_W7BpWz",
+        "promotion_card_47WTU8",
         "promotion_card_QAekpA",
         "promotion_card_eWpLBg",
-        "promotion_card_pPkPkp",
-        "promotion_card_L7hJ89"
+        "promotion_card_L7hJ89",
+        "promotion_card_pPkPkp"
       ],
       "name": "# Promotions list",
       "settings": {
