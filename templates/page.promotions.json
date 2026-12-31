@@ -127,6 +127,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_L7hJ89": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_33fb470a-7065-47aa-ad2c-db0bb4d54ae4.png",
+            "promotion_title": "25% de rabais",
+            "promotion_description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
+            "promotion_link": "shopify://collections/design-me",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -137,7 +151,8 @@
         "promotion_card_W7BpWz",
         "promotion_card_Bmi3gP",
         "promotion_card_eWpLBg",
-        "promotion_card_pPkPkp"
+        "promotion_card_pPkPkp",
+        "promotion_card_L7hJ89"
       ],
       "name": "# Promotions list",
       "settings": {
