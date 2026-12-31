@@ -101,7 +101,7 @@
             "description": "<p>Profitez de 20 % de rabais sur presque tout et économisez encore plus sur les prix déjà réduits des sections Soldes, Liquidation et Coffrets!</p>",
             "text_color": "#f6f6f6",
             "link_url": "shopify://collections/boxing-day",
-            "link_text": "Magasiner"
+            "link_text": "magasiner"
           }
         },
         "item_banner_GwFATX": {
@@ -159,11 +159,24 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px.png",
-            "background_color": "",
+            "background_color": "#FCAD88",
             "title": "EXTRA 10% DE RABAIS",
             "description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
-            "text_color": "",
+            "text_color": "#252728",
             "link_url": "shopify://collections/coffrets",
+            "link_text": "magasiner"
+          }
+        },
+        "item_banner_kAjKek": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Google_25_off_DesignMe_Janvier_2027_1200_x_628_px_750_x_600_px_1.png",
+            "background_color": "#FCAD88",
+            "title": "25% DE RABAIS",
+            "description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
+            "text_color": "#252728",
+            "link_url": "shopify://collections/design-me",
             "link_text": "magasiner"
           }
         }
@@ -174,7 +187,8 @@
         "item_banner_RMgyNB",
         "item_banner_ErkAzK",
         "item_banner_WTA3GJ",
-        "item_banner_4NerLr"
+        "item_banner_4NerLr",
+        "item_banner_kAjKek"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
       "settings": {
