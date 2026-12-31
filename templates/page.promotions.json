@@ -113,6 +113,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_pPkPkp": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1.png",
+            "promotion_title": "Blitz d'Économies XXL",
+            "promotion_description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : <strong>économisez jusqu’à 70 %</strong> sur une sélection de marques et produits favoris!</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-13",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -122,7 +136,8 @@
         "promotion_card_KjaEaF",
         "promotion_card_W7BpWz",
         "promotion_card_Bmi3gP",
-        "promotion_card_eWpLBg"
+        "promotion_card_eWpLBg",
+        "promotion_card_pPkPkp"
       ],
       "name": "# Promotions list",
       "settings": {
