@@ -501,6 +501,20 @@
             "expiration_month": "01",
             "expiration_day": "01"
           }
+        },
+        "promotion_card_3CJcja": {
+          "type": "promotion_card",
+          "disabled": true,
+          "settings": {
+            "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027.png",
+            "promotion_title": "30% de rabais",
+            "promotion_description": "<p>Vos essentiels Pureology préférés en grand format, à petit prix! Profitez de 30 % de rabais sur les shampoings et revitalisants en format litre.</p>",
+            "promotion_link": "shopify://collections/promo-du-moment-14",
+            "promotion_link_text": "Voir plus",
+            "card_with_expiration": false,
+            "expiration_month": "01",
+            "expiration_day": "01"
+          }
         }
       },
       "block_order": [
@@ -509,7 +523,8 @@
         "promotion_card_FGiEbd",
         "promotion_card_eRPPB3",
         "promotion_card_qrVjzg",
-        "promotion_card_NzaMUQ"
+        "promotion_card_NzaMUQ",
+        "promotion_card_3CJcja"
       ],
       "name": "# Promotions list",
       "settings": {
