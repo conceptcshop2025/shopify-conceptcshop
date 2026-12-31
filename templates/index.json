@@ -146,7 +146,7 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1.png",
-            "background_color": "#FCAD88",
+            "background_color": "#FDD8BE",
             "title": "BLITZ XXL D'ÉCONOMIES",
             "description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : économisez jusqu’à 70 % sur une sélection de marques et produits favoris!</p>",
             "text_color": "#252728",
@@ -158,7 +158,7 @@
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px.png",
+            "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px_b4b58137-bff2-4196-84c5-7de2ad219eaa.png",
             "background_color": "#FCAD88",
             "title": "EXTRA 10% DE RABAIS",
             "description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
@@ -171,8 +171,8 @@
           "type": "item_banner",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Google_25_off_DesignMe_Janvier_2027_1200_x_628_px_750_x_600_px_1.png",
-            "background_color": "#FCAD88",
+            "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px_4ad2b35c-6789-4e86-9c04-ab18b0eeac1b.png",
+            "background_color": "#FDD8BE",
             "title": "25% DE RABAIS",
             "description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
             "text_color": "#252728",
