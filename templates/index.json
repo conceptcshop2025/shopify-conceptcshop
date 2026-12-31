@@ -146,7 +146,7 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Blitz_XXL_Janvier_2027_750_x_600_px.png",
-            "background_color": "#FDD8BE",
+            "background_color": "#fdd8be",
             "title": "BLITZ XXL D'ÉCONOMIES",
             "description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : économisez jusqu’à 70 % sur une sélection de marques et produits favoris!</p>",
             "text_color": "#252728",
@@ -159,7 +159,7 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px_b4b58137-bff2-4196-84c5-7de2ad219eaa.png",
-            "background_color": "#FDD8BE",
+            "background_color": "#fdd8be",
             "title": "EXTRA 10% DE RABAIS",
             "description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
             "text_color": "#252728",
@@ -172,7 +172,7 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Google_25_off_DesignMe_Janvier_2027_1200_x_628_px_750_x_600_px.png",
-            "background_color": "#FDD8BE",
+            "background_color": "#fdd8be",
             "title": "25% DE RABAIS",
             "description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
             "text_color": "#252728",
@@ -476,7 +476,6 @@
         },
         "promotion_card_qrVjzg": {
           "type": "promotion_card",
-          "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Decembre_2026_7504cdac-6318-4428-bdb4-20ebb3c5894a.png",
             "promotion_title": "25% de rabais",
@@ -493,8 +492,8 @@
           "disabled": true,
           "settings": {
             "promotion_image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1_f4bdd1c8-a905-4989-b368-121cf86198a9.png",
-            "promotion_title": "20% de rabais",
-            "promotion_description": "<p>Profitez de jusqu’à 20 % de rabais sur la gamme Keratin Alpha Sleek de L’Oréal Professionnel, qui offre jusqu’à 2 semaines de lissage et de contrôle des frisottis.</p>",
+            "promotion_title": "Jusqu'à 40% de rabais!",
+            "promotion_description": "<p>Profitez de jusqu’à 40 % de rabais sur la gamme Keratin Alpha Sleek de L’Oréal Professionnel, qui offre jusqu’à 2 semaines de lissage et de contrôle des frisottis.</p>",
             "promotion_link": "shopify://collections/promo-du-moment-11",
             "promotion_link_text": "Voir plus",
             "card_with_expiration": false,
