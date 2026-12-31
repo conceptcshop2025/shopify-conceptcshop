@@ -147,7 +147,7 @@
           "settings": {
             "image": "shopify://shop_images/Blitz_XXL_Janvier_2027_750_x_600_px.png",
             "background_color": "#fdd8be",
-            "title": "BLITZ XXL D'ÉCONOMIES",
+            "title": "<strong>BLITZ XXL D'ÉCONOMIES</strong>",
             "description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : économisez jusqu’à 70 % sur une sélection de marques et produits favoris!</p>",
             "text_color": "#252728",
             "link_url": "shopify://collections/promo-du-moment-13",
@@ -160,7 +160,7 @@
           "settings": {
             "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px_b4b58137-bff2-4196-84c5-7de2ad219eaa.png",
             "background_color": "#fdd8be",
-            "title": "EXTRA 10% DE RABAIS",
+            "title": "<strong>EXTRA 10% DE RABAIS</strong>",
             "description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
             "text_color": "#252728",
             "link_url": "shopify://collections/coffrets",
@@ -173,7 +173,7 @@
           "settings": {
             "image": "shopify://shop_images/Google_25_off_DesignMe_Janvier_2027_1200_x_628_px_750_x_600_px.png",
             "background_color": "#fdd8be",
-            "title": "25% DE RABAIS",
+            "title": "<strong>25% DE RABAIS</strong>",
             "description": "<p>Un petit coup de fraîcheur pour votre routine capillaire! Découvrez les essentiels DESIGNME à 25 % de rabais.</p>",
             "text_color": "#252728",
             "link_url": "shopify://collections/design-me",
