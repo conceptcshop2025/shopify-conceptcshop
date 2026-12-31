@@ -153,6 +153,19 @@
             "link_url": "shopify://collections/promo-du-moment-13",
             "link_text": "magasiner"
           }
+        },
+        "item_banner_4NerLr": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Ilettre_Front_Site_Coffrets_Fetes_2026_750_x_600_px.png",
+            "background_color": "",
+            "title": "EXTRA 10% DE RABAIS",
+            "description": "<p>Encore plus d’économies sur vos coffrets préférés! Profitez d’un<strong> rabais supplémentaire de 10%</strong> sur une sélection de coffrets.</p>",
+            "text_color": "",
+            "link_url": "shopify://collections/coffrets",
+            "link_text": "magasiner"
+          }
         }
       },
       "block_order": [
@@ -160,7 +173,8 @@
         "item_banner_GwFATX",
         "item_banner_RMgyNB",
         "item_banner_ErkAzK",
-        "item_banner_WTA3GJ"
+        "item_banner_WTA3GJ",
+        "item_banner_4NerLr"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
       "settings": {
