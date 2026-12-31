@@ -350,7 +350,7 @@
       },
       "scheme-11f38a23-e97e-4695-9333-40fd29949921": {
         "settings": {
-          "background": "#6B1217",
+          "background": "#6b1217",
           "background_gradient": "",
           "text_color": "#ffffff",
           "primary_button_background": "#e4c0ae",
@@ -405,12 +405,12 @@
       },
       "scheme-54e3346b-ef23-4afe-a235-ed1d467921ec": {
         "settings": {
-          "background": "#c6c7b9",
+          "background": "#69715B",
           "background_gradient": "",
           "text_color": "#13120f",
-          "primary_button_background": "#c6c7b9",
+          "primary_button_background": "#69715B",
           "primary_button_text_color": "#13120f",
-          "circle_button_background": "#c6c7b9",
+          "circle_button_background": "#69715B",
           "circle_button_icon": "#13120f"
         }
       }
