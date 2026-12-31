@@ -140,13 +140,27 @@
             "link_url": "shopify://collections/coffre-a-outils-1",
             "link_text": "magasiner"
           }
+        },
+        "item_banner_WTA3GJ": {
+          "type": "item_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Onglet_Promotions_Janvier_2027_1.png",
+            "background_color": "",
+            "title": "BLITZ XXL D'ÉCONOMIES",
+            "description": "<p>Notre plus grande liquidation de surplus d’inventaire de l’année est de retour : économisez jusqu’à 70 % sur une sélection de marques et produits favoris!</p>",
+            "text_color": "",
+            "link_url": "shopify://collections/promo-du-moment-13",
+            "link_text": "magasiner"
+          }
         }
       },
       "block_order": [
         "item_banner_MyaTFF",
         "item_banner_GwFATX",
         "item_banner_RMgyNB",
-        "item_banner_ErkAzK"
+        "item_banner_ErkAzK",
+        "item_banner_WTA3GJ"
       ],
       "name": "t:c_sections.c_home_multi_banner.name",
       "settings": {
