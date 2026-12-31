@@ -40,7 +40,7 @@
         "message-1"
       ],
       "settings": {
-        "color_scheme": "scheme-6ba5bc6a-cbe8-4e62-b98b-782279d7de91",
+        "color_scheme": "scheme-54e3346b-ef23-4afe-a235-ed1d467921ec",
         "enable_sticky": true,
         "autoplay": true,
         "cycle_speed": 5,
@@ -50,7 +50,6 @@
     },
     "c_countdown_dXGgpQ": {
       "type": "c-countdown",
-      "disabled": true,
       "name": "C Countdown",
       "settings": {
         "color_scheme": "scheme-54e3346b-ef23-4afe-a235-ed1d467921ec",
@@ -68,7 +67,7 @@
         "button_link": "",
         "button_text": "",
         "button_background": "",
-        "button_text_color": "#F6F6F6",
+        "button_text_color": "#f6f6f6",
         "expiration_date": "2027-01-04 23:59",
         "expiration_behavior": "leave",
         "timer_position": "end",
@@ -79,7 +78,7 @@
         "countdown_text_color": "",
         "flip_background": "#ffffff",
         "flip_background_opacity": 100,
-        "flip_text_color": "#F6F6F6",
+        "flip_text_color": "#252728",
         "overlay_color": "#ffffff",
         "overlay_opacity": 30
       }
